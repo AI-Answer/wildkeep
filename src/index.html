@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Wildkeep • River Arena</title>
+<style>@font-face{font-family:Lilita;src:url('LILITAFONT')}@font-face{font-family:Nunito;src:url('NUNITOFONT')}/*STYLES*/</style>
+</head><body>
+<div id="world">
+<canvas id="terrain"></canvas><canvas id="board" aria-label="River arena. Defend your blue keep and destroy the red keep."></canvas>
+<div id="hud">
+ <section id="blue" class="player"><div class="avatar"></div><div class="banner"><span>You</span><div class="rank"><i class="cup"></i><b id="rating">1000</b></div></div></section>
+ <section id="red" class="player"><div class="avatar"></div><div class="banner"><span>Ember AI</span><div class="rank"><i class="cup"></i><b id="rival">1000</b></div></div></section>
+ <div id="clock">
+  <div class="points"><i class="rook"></i><span id="us">0</span></div>
+  <div id="time">2:00</div>
+  <div class="points"><i class="rook"></i><span id="them">0</span></div>
+  <div id="bonus" hidden>2× MANA</div>
+ </div>
+ <div id="start">
+  <button class="gold" id="battle"><i id="cross"></i>Battle</button>
+  <div id="difficulty"><button aria-label="Easier opponent" id="easier">‹</button><button id="mode">Normal</button><button aria-label="Harder opponent" id="harder">›</button></div>
+ </div>
+ <div id="cue" hidden></div>
+ <div id="dock">
+  <div id="hand"></div>
+  <div id="queue"><span>Next</span><div id="preview"></div></div>
+  <div id="gauge"><div id="gem"></div><div id="meter"><div id="fill"></div></div><b id="amount">7 / 10</b></div>
+ </div>
+ <div id="left" class="controls"><button id="deck" class="square" title="Battle deck (D)" aria-label="Battle deck"></button><button id="help" class="square" title="How to play (H)" aria-label="How to play">?</button></div>
+ <div id="right" class="controls"><button class="square" id="sound" title="Sound (M)" aria-label="Toggle sound"></button><button class="square" id="expand" title="Full screen (F)" aria-label="Full screen"></button><button class="square" id="pause" title="Pause (Esc)" aria-label="Pause" hidden></button></div>
+ <div id="toast" hidden role="status"></div>
+</div>
+<div id="shade" hidden><section id="panel" role="dialog" aria-modal="true" aria-labelledby="heading"></section></div>
+</div>
+<script>/*SCRIPT*/</script></body></html>
